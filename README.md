@@ -21,6 +21,7 @@ The app is used by approximately 12–15 users and helps manage stock, productio
 **Tech stack:** Kotlin, Android, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Dagger-Hilt, Firebase Authentication, Firebase Realtime Database, Git/GitHub.
 
 **Status:** Production / Maintenance
+
 **Repository:** Private due to client confidentiality
 
 ---
@@ -32,6 +33,7 @@ Kotlin Multiplatform project in development focused on daily organization, calen
 **Tech stack:** Kotlin Multiplatform, Kotlin, Android, Jetpack Compose, Clean Architecture, Git/GitHub.
 
 **Status:** In development
+
 **Repository:** Private / Personal project
 
 ---
@@ -43,6 +45,7 @@ Local AI assistant in development with voice, chat, local models, custom UI and 
 **Tech stack:** Kotlin Multiplatform, Kotlin, Ollama, local AI, Android, desktop, modular architecture, Git/GitHub.
 
 **Status:** In development
+
 **Repository:** Private / Personal project
 
 ## Main Skills
@@ -63,5 +66,6 @@ Local AI assistant in development with voice, chat, local models, custom UI and 
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/alexandrezervamoreno
+
 GitHub: https://github.com/azervadev
 
