@@ -18,35 +18,13 @@ Production Android application developed for internal business management.
 
 The app is used by approximately 12–15 users and helps manage stock, production, routes, clients, orders, reports, user roles and Bluetooth ticket printing.
 
-**Tech stack:** Kotlin, Android, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Dagger-Hilt, Firebase Authentication, Firebase Realtime Database, Git/GitHub.
+**Tech stack:** Kotlin, Android, Jetpack Compose, MVVM, Clean Architecture, Coroutines, Dagger-Hilt, Firebase Authentication, Firebase Realtime Database, Git/GitHub, Bluetooht.
 
 **Status:** Production / Maintenance
 
 **Repository:** Private due to client confidentiality
 
 ---
-
-### EasyLife
-
-Kotlin Multiplatform project in development focused on daily organization, calendar management, groups, friend requests and shared lists.
-
-**Tech stack:** Kotlin Multiplatform, Kotlin, Android, Jetpack Compose, Clean Architecture, Git/GitHub.
-
-**Status:** In development
-
-**Repository:** Private / Personal project
-
----
-
-### Jarvis Nexus
-
-Local AI assistant in development with voice, chat, local models, custom UI and secure remote access.
-
-**Tech stack:** Kotlin Multiplatform, Kotlin, Ollama, local AI, Android, desktop, modular architecture, Git/GitHub.
-
-**Status:** In development
-
-**Repository:** Private / Personal project
 
 ## Main Skills
 
